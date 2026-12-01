@@ -32,7 +32,11 @@ portfolio/
     │           ├── assets/
     │           ├── docs/
     │           └── technical/
-    └── steppe-navigator/
+    ├── steppe-navigator/
+    │   ├── README.md
+    │   ├── README_Ru.md
+    │   └── assets/
+    └── retail-sales-analysis/
         ├── README.md
         ├── README_Ru.md
         └── assets/
@@ -63,5 +67,11 @@ A public-sector Data Analytics / BI project based on a regional career-guidance 
 The Tableau dashboards examine pilot delivery, plans after school, differences across territories and grades, certainty of educational choice, potential educational migration, and students' occupational awareness based on classified free-text responses. The project focuses on analytical exploration and management use while making its cohort, interpretation, privacy, and AI-assistance boundaries explicit.
 
 [View the STEPPE Navigator project](projects/steppe-navigator/README.md)
+
+### Retail Sales Data Cleaning and Analysis
+
+A compact Excel-based analysis completed as part of an Upwork Data Analyst skills test. It covers data-quality checks, documented corrections and assumptions, completed-order performance, and concise business recommendations.
+
+[View the Retail Sales Data Cleaning and Analysis project](projects/retail-sales-analysis/README.md)
 
 More projects and analytical cases will be added as the portfolio develops.
